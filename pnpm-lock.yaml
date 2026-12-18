@@ -1532,8 +1532,8 @@ packages:
   lodash.uniqby@4.5.0:
     resolution: {integrity: sha512-IRt7cfTtHy6f1aRVA5n7kT8rgN3N1nH6MOWLcHfpWG2SH19E3JksLK38MktLxZDhlAjCP9jpIXkOnRXlu6oByQ==}
 
-  lodash@4.17.21:
-    resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
+  lodash@4.18.1:
+    resolution: {integrity: sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==}
 
   magic-string@0.30.2:
     resolution: {integrity: sha512-lNZdu7pewtq/ZvWUp9Wpf/x7WzMTsR26TWV03BRZrXFsv+BI6dy8RAiKgm1uM/kyR0rCfUcqvOlXKG66KhIGug==}
@@ -2516,7 +2516,7 @@ snapshots:
       '@transloadit/prettier-bytes': 0.0.9
       '@uppy/store-default': 3.0.3
       '@uppy/utils': 5.5.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       mime-match: 1.0.2
       namespace-emitter: 2.0.1
       nanoid: 4.0.2
@@ -2533,7 +2533,7 @@ snapshots:
       '@uppy/utils': 5.5.0
       classnames: 2.3.2
       is-shallow-equal: 1.0.1
-      lodash: 4.17.21
+      lodash: 4.18.1
       memoize-one: 6.0.0
       nanoid: 4.0.2
       preact: 10.17.1
@@ -2578,7 +2578,7 @@ snapshots:
 
   '@uppy/utils@5.5.0':
     dependencies:
-      lodash: 4.17.21
+      lodash: 4.18.1
       preact: 10.17.1
 
   '@vitejs/plugin-vue@4.3.4(vite@4.4.9(@types/node@22.9.0)(sass@1.68.0)(terser@5.36.0))(vue@3.3.4)':
@@ -3626,7 +3626,7 @@ snapshots:
       lodash._baseiteratee: 4.7.0
       lodash._baseuniq: 4.6.0
 
-  lodash@4.17.21: {}
+  lodash@4.18.1: {}
 
   magic-string@0.30.2:
     dependencies:
@@ -4173,7 +4173,7 @@ snapshots:
       eslint-visitor-keys: 3.4.3
       espree: 9.6.1
       esquery: 1.6.0
-      lodash: 4.17.21
+      lodash: 4.18.1
       semver: 7.6.3
     transitivePeerDependencies:
       - supports-color
